@@ -1,0 +1,96 @@
+---
+title: "ILUMINA DAY 2025"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    smooth-scroll: true
+    css: styles.css
+---
+
+<div id="starfield"></div>
+<div class="content">
+---
+
+## Sobre o Evento
+ 
+O ILUMINA DAY 2025, que ocorrerá no dia 23 de outubro de 2025, reunirá
+acadêmicos, empreendedores, representantes do setor público e privado em um ambiente
+voltado para a troca de experiências e a geração de oportunidade.
+
+---
+
+## Programação  
+::: {.programacao}
+- 🔆 09h00 - Abertura Oficial
+Discurso de representantes da URCA, PROEI, FUNCAP e SEBRAE
+Apresentação do evento e objetivos principais – 9h
+
+09h30 - Keynote Speak
+Tema: "Inovação como Motor do Desenvolvimento Regional Social"
+Como a inovação pode impulsionar uma região como polo de tecnologia e empreendedorismo
+Palestrante: Prof. Cesar Paes – Inovador Social e empreendedor
+
+- 🧘 *10h15 - Painel: O Futuro da Inovação no Cariri
+Tema: “Construindo um Ecossistema de Sucesso e o papel da URCA na consolidação do Kariri
+Valley através do CIT, Faísca Lab e o Ponto focal do Profnit.”
+Participantes:
+Prof. Tatiane Betat Kohlrausch - Representante do Faísca Lab
+Prof. Dr. Apiano Ferreira de Morais Neto - Representante do Profnit
+Prof. Dra. Francisca Jeanne Sidrim de Figueiredo - Representante do CIT – 10h  
+
+- 🎶 11h30 - Pitch de Startups & Projetos de Inovação
+Startups e iniciativas inovadoras da região apresentando soluções para desafios locais – 14h  
+- 💡 **Tarde - Hands-On e Experiências Imersivas
+
+14h00 - Palestra: Conexão Academia-Mercado
+Tema: "Da Pesquisa ao Mercado: Como Transformar Ciência em Negócios"
+Palestrantes: Prof. Cicero Eduardo de Matos Cassiano – 
+Atividades Simultâneas (14h30 - 17h00) – Espaço de Inovação Interativa
+Planetário Digital – Uma experiência imersiva no universo da ciência e tecnologia
+Óculos 3D e Realidade Virtual – Simulações interativas de inovação e empreendedorismo
+Games & Simuladores – Teste de habilidades empreendedoras e tecnológicas
+Impressora 3D – Demonstração prática de prototipagem rápida
+
+15h00 - Oficinas Práticas & Workshops
+Oficina 1: Design Thinking para Startups (Faísca Lab)
+
+Oficina 2: Modelagem de Negócios e Captação de Investimentos (SEBRAE)
+
+Oficina 3: Prototipagem Rápida e Testes de Mercado (Sabão Juá)
+
+17h00 - Mesa-Redonda: Financiamento para Startups e Negócios Inovadores
+Tema: "Como captar recursos e estruturar um negócio inovador?"
+Convidados:
+Prof. Dr. Samuel Façanha Câmara - Cientista Chefe de Inovação
+Representante do Banco do Nordeste (FNE Inovação)
+18h00 - FUNCAP: Impulsionando a Ciência, Tecnologia e Inovação no Ceará"
+O papel da FUNCAP no desenvolvimento do estado e oportunidades através de seus editais.
+
+Palestrantes:
+Marna Pinheiro Rocha - Analista Administrativo da FUNCAP
+
+Cândida Danielle Silveira Oliveira – Coordenadora do Núcleo de Inovação empresarial da FUNCAP
+:::
+
+---
+
+## Local  
+📍 Local: Universidade Regional do Cariri (URCA)
+Data: 23/10/2025
+Duração: manhã, tarde e noite
+[Ver no Google Maps](https://maps.google.com)
+
+---
+
+## Inscrições  
+👉 [Clique aqui para se inscrever](https://forms.gle/xxxxx)
+
+---
+
+## Contato  
+✉️ contato: Proei@urca.br
+
+</div>
+
+<script src="animations.js"></script>
